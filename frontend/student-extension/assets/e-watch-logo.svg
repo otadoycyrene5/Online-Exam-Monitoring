@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" role="img" aria-labelledby="ewatch-logo-title ewatch-logo-description">
+  <title id="ewatch-logo-title">E-Watch</title>
+  <desc id="ewatch-logo-description">A symmetrical eye with three upper outer lashes, a dark rose iris, and a soft blush verification checkmark.</desc>
+
+
+  <path d="M6 34C17 14 47 14 58 34C47 54 17 54 6 34Z"
+        stroke="#34282E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+
+  <path d="M44 22L47 16M50 26L55 21M55 30L61 27"
+        stroke="#34282E" stroke-width="3" stroke-linecap="round"/>
+
+  <circle cx="32" cy="34" r="11" fill="#943F55"/>
+  <path d="M26.5 34L30.5 38L38 30"
+        stroke="#FFDBDA" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install E-Watch Student Extension</title>
+  <link rel="stylesheet" href="css/popup.css">
+  <script src="js/extension-entry.js" defer></script>
+</head>
+<body>
+  <header class="popup-header"><span class="brand"><span class="logo"><img src="assets/e-watch-logo.svg" width="26" height="26" alt=""></span><span>E-Watch<span class="brand-dot">.</span></span></span></header>
+  <main id="content">
+    <h1>Open E-Watch from Chrome.</h1>
+    <section class="card">
+      <h2>Install the Student Extension</h2>
+      <p>This file is an installation guide. The Student Interface runs in the Chrome toolbar popup, not in a website tab.</p>
+      <ol>
+        <li>Open <code>chrome://extensions</code> in Chrome.</li>
+        <li>Turn on <strong>Developer mode</strong>.</li>
+        <li>Choose <strong>Load unpacked</strong> and select the <strong>student-extension</strong> folder containing <strong>manifest.json</strong>.</li>
+        <li>Pin <strong>E-Watch Student</strong> from Chrome's Extensions menu.</li>
+        <li>Click the E-Watch eye icon to open the 400px Student popup.</li>
+      </ol>
+      <p class="muted">Already installed? Click Reload on its Chrome extensions card, then open it from the toolbar icon again.</p>
+    </section>
+    <details class="card"><summary>Legacy browser data</summary><p>Your previous browser records have not been deleted. You can download a backup here before using the extension's separate storage.</p><button id="backup-preview" class="btn outline">Download browser-data backup</button><p id="backup-status" class="muted" role="status"></p></details>
+  </main>
+</body>
+</html>

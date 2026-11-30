@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" class="extension-popup">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>E-Watch Student</title>
+  <link rel="stylesheet" href="css/popup.css">
+  <script src="js/data-contract.js" defer></script>
+  <script src="js/status.js" defer></script>
+  <script src="js/extension-model.js" defer></script>
+  <script src="js/auth-ui.js" defer></script>
+  <script src="js/popup.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <div id="app" class="popup-app">
+  <header class="popup-header"><a class="brand" href="#home"><span class="logo"><img src="assets/e-watch-logo.svg" width="26" height="26" alt=""></span><span>E-Watch<span class="brand-dot">.</span></span></a><div class="header-actions"><button id="account-toggle" class="account-toggle" hidden aria-label="Student account" aria-haspopup="menu" aria-expanded="false" aria-controls="account-menu" popovertarget="account-menu"></button></div></header>
+  <div id="account-menu" class="account-menu" role="menu" aria-label="Student account" popover="auto"><button type="button" class="account-menu-item" role="menuitem" data-action="profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg>My Profile</button><div class="account-menu-divider" role="separator"></div><button type="button" id="signout" class="account-menu-item account-signout" role="menuitem"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H4v14h5m6-14 7 7-7 7m-7-7h14"/></svg>Log Out</button></div>
+  <div id="feedback" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+  <main id="content" tabindex="-1"><p>Loading your workspace…</p></main>
+  </div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title"><form method="dialog"><header><h2 id="confirm-title"></h2><button value="cancel" class="close" aria-label="Close confirmation">×</button></header><p id="confirm-message"></p><div class="actions"><button value="cancel" class="btn outline">Cancel</button><button value="confirm" class="btn" id="confirm-action">Confirm</button></div></form></dialog>
+</body>
+</html>

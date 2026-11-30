@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#943F55">
+  <title>E-Watch | Teacher Portal</title>
+  <script src="html.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+<div class="auth-layout teacher-auth" id="teacher-auth-shell">
+<aside class="auth-side">
+<div class="brand invert"><span class="logo" aria-hidden="true"><img src="assets/e-watch-logo.svg" alt="" width="28" height="28"></span>
+<div>E-Watch<span style="color:#d9a1b2">.</span><small>Online Examination Monitoring System</small>
+</div>
+</div>
+<div class="auth-story">
+<h1 aria-label="A clearer view of every examination."><span class="auth-title-line">A clearer view of</span><span class="auth-title-line">every examination.</span>
+</h1>
+<p class="auth-tagline">Monitor with clarity. Examine with confidence.</p>
+</div>
+</aside>
+<main class="auth-main">
+<div class="mobile-logo">
+<div class="brand "><span class="logo" aria-hidden="true"><img src="assets/e-watch-logo.svg" alt="" width="28" height="28"></span>
+<div>E-Watch<span style="color:#d9a1b2">.</span><small>Online Examination Monitoring System</small>
+</div>
+</div>
+</div>
+<!-- Login -->
+<section class="auth-panel" id="login-page" data-page="login">
+<h2>Welcome back!</h2>
+<p class="subtext">Log in to manage your examinations and classes.</p>
+<div id="form-notice" class="notice" hidden="" data-dom-id="form-notice" role="alert" aria-live="assertive" aria-atomic="true" tabindex="-1">
+</div>
+<form id="login-form" novalidate="" data-dom-id="login-form">
+<div class="field">
+<label for="email" data-dom-for="email">Email address</label>
+<div class=""><input id="email" name="email" type="email" placeholder="name@gmail.com" autocomplete="email" aria-invalid="false" data-dom-id="email" required aria-describedby="error-email" data-dom-aria-describedby="error-email">
+</div><small class="error" id="error-email" role="alert" aria-atomic="true" data-dom-id="error-email"></small>
+</div>
+<div class="field">
+<label for="password" data-dom-for="password">Password</label>
+<div class="password-wrap"><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" aria-invalid="false" data-dom-id="password" required aria-describedby="error-password" data-dom-aria-describedby="error-password"><button type="button" class="eye" data-eye="password" aria-label="Show password" aria-pressed="false" data-dom-data-eye="password"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+</div><small class="error" id="error-password" role="alert" aria-atomic="true" data-dom-id="error-password"></small>
+</div>
+<div class="row-between auth-recovery-link"><a href="#forgot">Forgot password?</a>
+</div><button class="btn full" type="submit">Log in to E-Watch →</button>
+</form>
+<p class="center space-top muted">New to E-Watch? <a href="#register">Create an account</a>
+</p>
+</section>
+<!-- Registration -->
+<section class="auth-panel" id="register-page" data-page="register" hidden>
+<h2>Create your account</h2>
+<p class="subtext">Create your account to get started with E-Watch.</p>
+<div id="register-form-notice" class="notice" hidden="" data-dom-id="form-notice" role="alert" aria-live="assertive" aria-atomic="true" tabindex="-1">
+</div>
+<form id="register-register-form" novalidate="" data-dom-id="register-form">
+<div class="twocol">
+<div class="field">
+<label for="register-firstName" data-dom-for="firstName">First name</label>
+<div class=""><input id="register-firstName" name="firstName" type="text" placeholder="First name" autocomplete="given-name" aria-invalid="false" data-dom-id="firstName" required aria-describedby="register-error-firstName" data-dom-aria-describedby="error-firstName">
+</div><small class="error" id="register-error-firstName" role="alert" aria-atomic="true" data-dom-id="error-firstName"></small>
+</div>
+<div class="field">
+<label for="register-lastName" data-dom-for="lastName">Last name</label>
+<div class=""><input id="register-lastName" name="lastName" type="text" placeholder="Last name" autocomplete="family-name" aria-invalid="false" data-dom-id="lastName" required aria-describedby="register-error-lastName" data-dom-aria-describedby="error-lastName">
+</div><small class="error" id="register-error-lastName" role="alert" aria-atomic="true" data-dom-id="error-lastName"></small>
+</div>
+</div>
+<div class="field">
+<label for="register-email" data-dom-for="email">School email</label>
+<div class=""><input id="register-email" name="email" type="email" placeholder="name@gmail.com" autocomplete="email" aria-invalid="false" data-dom-id="email" required aria-describedby="register-error-email" data-dom-aria-describedby="error-email">
+</div><small class="error" id="register-error-email" role="alert" aria-atomic="true" data-dom-id="error-email"></small>
+</div>
+<div class="field">
+<label for="register-school" data-dom-for="school">School / institution</label>
+<div class=""><input id="register-school" name="school" type="text" placeholder="Your institution" autocomplete="off" aria-invalid="false" data-dom-id="school" required aria-describedby="register-error-school" data-dom-aria-describedby="error-school">
+</div><small class="error" id="register-error-school" role="alert" aria-atomic="true" data-dom-id="error-school"></small>
+</div>
+<div class="field">
+<label for="register-password" data-dom-for="password">Password</label>
+<div class="password-wrap"><input id="register-password" name="password" type="password" placeholder="Create a strong password" autocomplete="new-password" aria-invalid="false" data-dom-id="password" required aria-describedby="register-error-password register-password-hint" data-dom-aria-describedby="error-password password-hint"><button type="button" class="eye" data-eye="register-password" aria-label="Show password" aria-pressed="false" data-dom-data-eye="password"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+</div><small class="error" id="register-error-password" role="alert" aria-atomic="true" data-dom-id="error-password"></small>
+<div class="hint" id="register-password-hint" data-dom-id="password-hint">At least 12 characters, uppercase, lowercase and a number.</div>
+</div>
+<div class="field">
+<label for="register-confirm" data-dom-for="confirm">Confirm password</label>
+<div class="password-wrap"><input id="register-confirm" name="confirm" type="password" placeholder="Repeat your password" autocomplete="new-password" aria-invalid="false" data-dom-id="confirm" required aria-describedby="register-error-confirm" data-dom-aria-describedby="error-confirm"><button type="button" class="eye" data-eye="register-confirm" aria-label="Show password" aria-pressed="false" data-dom-data-eye="confirm"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+</div><small class="error" id="register-error-confirm" role="alert" aria-atomic="true" data-dom-id="error-confirm"></small>
+</div><button class="btn full" type="submit">Create teacher account →</button>
+</form>
+<p class="center space-top muted">Already have an account? <a href="#login">Log in</a>
+</p>
+</section>
+<!-- Password recovery -->
+<section class="auth-panel" id="forgot-page" data-page="forgot" hidden>
+<h2>Forgot your password?</h2>
+<p class="subtext">Enter your registered email to receive password reset instructions.</p>
+<div id="forgot-form-notice" class="notice" hidden="" data-dom-id="form-notice" role="alert" aria-live="assertive" aria-atomic="true" tabindex="-1">
+</div>
+<form id="forgot-forgot-form" novalidate="" data-dom-id="forgot-form">
+<div class="field">
+<label for="forgot-email" data-dom-for="email">Email address</label>
+<div class=""><input id="forgot-email" name="email" type="email" placeholder="name@gmail.com" autocomplete="email" aria-invalid="false" data-dom-id="email" required aria-describedby="forgot-error-email" data-dom-aria-describedby="error-email">
+</div><small class="error" id="forgot-error-email" role="alert" aria-atomic="true" data-dom-id="error-email"></small>
+</div><button class="btn full" type="submit">Request reset →</button>
+</form>
+<p class="center space-top"><a href="#login">← Back to log in</a>
+</p>
+</section>
+</main>
+</div>
+<div id="teacher-workspace" hidden><a class="skip-link" href="#main-content">Skip to content</a>
+<div class="sidebar-overlay" id="overlay">
+</div>
+<div class="layout">
+<aside class="sidebar" id="sidebar"><a class="brand" href="#dashboard"><span class="logo" aria-hidden="true"><img src="assets/e-watch-logo.svg" alt="" width="26" height="26"></span>
+<div>E-Watch<span style="color:#d9a1b2">.</span>
+</div></a>
+<div class="nav-heading">Workspace</div>
+<nav aria-label="Main navigation"><a href="#dashboard" class="nav-btn active" aria-current="page"><span class="nav-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect></svg></span>Dashboard</a><a href="#classes" class="nav-btn "><span class="nav-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M3 10h18"></path></svg></span>Classes</a><a href="#examinations" class="nav-btn "><span class="nav-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 3h6v4H9zM9 12h6M9 16h6"></path></svg></span>Examinations</a><a href="#monitoring" class="nav-btn "><span class="nav-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>Live Monitoring</a><a href="#reports" class="nav-btn "><span class="nav-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18h17M8 16v-4M13 16V7M18 16v-6"></path></svg></span>Reports</a>
+</nav>
+
+</aside>
+<div class="content-wrap">
+<!-- Move shared controls here while the page updates. -->
+<div id="workspace-control-store" hidden>
+<button id="mobile-menu" class="mobile-menu" aria-label="Open navigation">☰</button>
+<div class="profile-mini"><button class="btn outline" data-action="notifications" aria-label="Notifications"><svg width="21" height="21" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg><span class="notification-count" hidden aria-hidden="true"></span></button><button type="button" class="avatar" id="profile-menu-toggle" aria-label="Account menu" aria-haspopup="menu" aria-controls="profile-dropdown" aria-expanded="false">AR</button>
+<div id="profile-dropdown" class="profile-dropdown" role="menu" aria-labelledby="profile-menu-toggle" popover="manual" hidden>
+<a href="#profile" role="menuitem" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg>My Profile</a>
+<div class="profile-dropdown-divider" role="separator"></div>
+<button type="button" role="menuitem" tabindex="-1" data-profile-logout><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5H4v14h5M14 8l4 4-4 4M8 12h10"></path></svg>Log Out</button>
+</div>
+</div>
+</div>
+<main id="main-content" tabindex="-1" data-page-host="teacher">
+<!-- Dashboard -->
+<section class="main dashboard-main" id="dashboard-page" hidden data-page="dashboard">
+<div class="section-head workspace-heading">
+<div class="workspace-title">
+<h1>Good day, Alexandra!</h1>
+</div>
+<div class="workspace-header-actions"></div>
+</div>
+<div class="metric-grid">
+<div class="card metric"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M3 10h18"></path></svg></span>
+<div class="number">3</div>
+<h3>Total Classes</h3>
+</div>
+<div class="card metric"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg></span>
+<div class="number">5</div>
+<h3>Total Students</h3>
+</div>
+<div class="card metric"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 3h6v4H9zM9 12h6M9 16h6"></path></svg></span>
+<div class="number">4</div>
+<h3>Total Examinations</h3>
+</div>
+<div class="card metric"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span>
+<div class="number">0</div>
+<h3>Active Exams</h3>
+</div>
+</div>
+<div class="dashboard-grid">
+        <section class="card dashboard-upcoming dashboard-summary-card">
+<div class="card-head section-header row-between dashboard-summary-header">
+<h3 class="section-heading">Upcoming examinations</h3><a class="dashboard-action-link" href="#examinations">View all →</a>
+</div>
+        <div class="table-scroll upcoming-table">
+<table class="upcoming-exams-table" role="table" aria-label="Upcoming examinations">
+<thead role="rowgroup">
+<tr role="row"><th scope="col" role="columnheader">Examination</th><th scope="col" role="columnheader">Class</th><th scope="col" role="columnheader">Date &amp; time</th><th scope="col" role="columnheader">Status</th><th scope="col" role="columnheader">Actions</th>
+</tr>
+</thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" data-label="Examination"><button class="text-btn" data-action="exam-details" data-id="e2">Web Development · Midterm</button></td><td role="cell" data-label="Class">BSIT 2B<small>Web Development</small></td><td role="cell" data-label="Date & time">Nov 8, 2026, 4:46 PM<small>90 minutes</small></td><td role="cell" data-label="Status"><span class="tag scheduled">Scheduled</span></td><td role="cell" data-label="Actions">
+<div class="actions"><button type="button" class="btn small" data-action="exam-details" data-id="e2">View Details</button>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+        </section>
+        <section class="card dashboard-live dashboard-summary-card">
+<div class="card-head section-header row-between dashboard-summary-header"><h3 class="section-heading">Live Exam Snapshot</h3></div>
+<div class="snapshot-empty empty-state">
+<h3>No active exam monitoring</h3>
+<p>Ongoing examinations will appear here.</p>
+</div>
+</section>
+      </div>
+      <section class="card dashboard-examination-results">
+<div class="card-head row-between dashboard-summary-header dashboard-results-header">
+<h3>Recent Examination Results</h3><a class="dashboard-action-link" href="#reports" data-action="all-reports">View all →</a>
+</div>
+<div class="recent-results-empty empty-state">
+<span class="recent-results-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v4H9zM9 12h6M9 16h6"/></svg></span>
+<h3>No examination results yet</h3><p>Completed examinations will appear here.</p>
+</div>
+
+      </section>
+</section>
+<!-- Classes -->
+<section class="main " id="classes-page" hidden data-page="classes">
+<div class="section-head workspace-heading">
+<div class="workspace-title">
+<h1>Classes</h1>
+</div>
+<div class="workspace-header-actions"></div>
+</div>
+
+<div class="toolbar classes-toolbar"><input aria-label="Search" id="classes-search" type="search" placeholder="Search class or section…" value="" data-dom-id="search"><select aria-label="Filter" id="classes-filter" data-dom-id="filter"><option value="all" selected="">Active classes</option><option value="archived">Archived classes</option></select><span id="classes-result-count" class="muted" data-dom-id="result-count"></span><button type="button" class="btn " data-action="class-new" data-id="">＋ Create Class</button>
+</div>
+<div id="classes-results" data-dom-id="results">
+<div class="class-grid">
+<section class="card class-card">
+<div class="class-card-header"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M3 10h18"></path></svg></span><div class="class-card-information"><h2>Database Systems</h2><p>BSIT 3A</p></div></div>
+
+<div class="card-footer">3 enrolled students &middot; 2 examinations</div>
+<div class="actions"><button type="button" class="btn " data-action="class-details" data-id="c1">View Class</button>
+</div>
+</section>
+<section class="card class-card">
+<div class="class-card-header"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M3 10h18"></path></svg></span><div class="class-card-information"><h2>Web Development</h2><p>BSIT 2B</p></div></div>
+
+<div class="card-footer">3 enrolled students &middot; 1 examinations</div>
+<div class="actions"><button type="button" class="btn " data-action="class-details" data-id="c2">View Class</button>
+</div>
+</section>
+<section class="card class-card">
+<div class="class-card-header"><span class="metric-icon"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><path d="M3 10h18"></path></svg></span><div class="class-card-information"><h2>Networking Fundamentals</h2><p>BSIT 2A</p></div></div>
+
+<div class="card-footer">2 enrolled students &middot; 1 examinations</div>
+<div class="actions"><button type="button" class="btn " data-action="class-details" data-id="c3">View Class</button>
+</div>
+</section>
+</div>
+</div>
+</section>
+<!-- Examinations -->
+<section class="main" id="class-details-page" hidden data-page="class-details"></section>
+<section class="main " id="examinations-page" hidden data-page="examinations">
+<div class="section-head workspace-heading">
+<div class="workspace-title">
+<h1>Examinations</h1>
+</div>
+<div class="workspace-header-actions"></div>
+</div>
+
+<div class="toolbar classes-toolbar"><input aria-label="Search" id="examinations-search" type="search" placeholder="Search examination, class, or code…" value="" data-dom-id="search"><select aria-label="Filter" id="examinations-filter" data-dom-id="filter"><option value="all" selected>All statuses</option><option value="Scheduled">Scheduled</option><option value="Active">In Progress</option><option value="Completed">Completed</option></select><span id="examinations-result-count" class="muted" data-dom-id="result-count"></span><button type="button" class="btn" data-action="exam-new" data-id="">＋ Create Examination</button></div>
+<section class="card" id="examinations-results" data-dom-id="results">
+<div class="table-scroll">
+<table>
+<thead>
+<tr><th>Examination</th><th>Schedule</th><th>Status</th><th>Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><button class="text-btn" data-action="exam-details" data-id="e1">Database Systems · Practical Quiz</button><small>BSIT 3A · EW-2026</small></td><td>Nov 6, 2026, 4:46 PM<small>60 minutes</small></td><td><span class="tag active">Active</span></td><td>
+<div class="actions examination-row-actions"><button type="button" class="btn" data-action="exam-details" data-id="e1">View Details</button>
+</div></td>
+</tr>
+<tr><td><button class="text-btn" data-action="exam-details" data-id="e2">Web Development · Midterm</button><small>BSIT 2B · WEB-2026</small></td><td>Nov 8, 2026, 4:46 PM<small>90 minutes</small></td><td><span class="tag scheduled">Scheduled</span></td><td>
+<div class="actions examination-row-actions"><button type="button" class="btn" data-action="exam-details" data-id="e2">View Details</button>
+</div></td>
+</tr>
+<tr><td><button class="text-btn" data-action="exam-details" data-id="e3">Networking · Fundamentals</button><small>BSIT 2A · NET-2026</small></td><td>Nov 10, 2026, 4:46 PM<small>45 minutes</small></td><td><span class="tag draft">Draft</span></td><td>
+<div class="actions examination-row-actions"><button type="button" class="btn" data-action="exam-details" data-id="e3">View Details</button>
+</div></td>
+</tr>
+<tr><td><button class="text-btn" data-action="exam-details" data-id="e4">Database Systems · Quiz 02</button><small>BSIT 3A · DB-002</small></td><td>Nov 4, 2026, 4:46 PM<small>30 minutes</small></td><td><span class="tag completed">Completed</span></td><td>
+<div class="actions examination-row-actions"><button type="button" class="btn" data-action="exam-details" data-id="e4">View Details</button>
+</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<!-- Monitoring -->
+<section class="main" id="exam-report-page" hidden data-page="exam-report"></section>
+<section class="main" id="exam-history-page" hidden data-page="exam-history"></section>
+<section class="main" id="exam-details-page" hidden data-page="exam-details"></section>
+<section class="main" id="monitoring-page" hidden data-page="monitoring"></section>
+<!-- Reports -->
+<section class="main" id="reports-page" hidden data-page="reports"></section>
+<!-- Integration -->
+
+<!-- Profile -->
+<section class="main" id="profile-page" hidden data-page="profile"></section>
+
+<section class="main" id="notifications-page" hidden data-page="notifications"></section>
+
+</main>
+
+</div>
+</div>
+</div>
+</div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<!-- JavaScript fills the __EW_SLOT_n__ placeholders. -->
+<script type="text/html" id="workspace-svg-template">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">__EW_SLOT_0__</svg>
+</script>
+<script type="text/html" id="workspace-btn-template">
+<button type="button" class="btn __EW_SLOT_0__" data-action="__EW_SLOT_1__" data-id="__EW_SLOT_2__">__EW_SLOT_3__</button>
+</script>
+<script type="text/html" id="workspace-tag-template">
+<span class="tag __EW_SLOT_0__">__EW_SLOT_1__</span>
+</script>
+<script type="text/html" id="workspace-status-unavailable-template"><p class="notice" role="alert">Saved records are currently unavailable or incomplete. Displayed history may be cached; missing monitoring data is not treated as zero.</p></script>
+<script type="text/html" id="workspace-empty-template">
+<div class="empty empty-state">
+<h3>__EW_SLOT_0__</h3>
+<p>__EW_SLOT_2__</p>__EW_SLOT_1__</div>
+</script>
+<script type="text/html" id="workspace-section-head-template">
+<div class="section-head workspace-heading">
+<div class="workspace-title">
+<h1>__EW_SLOT_0__</h1>
+</div>
+<div class="workspace-header-actions"></div>
+</div>
+</script>
+<script type="text/html" id="workspace-page-actions-template">
+<div class="workspace-page-actions">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-card-template">
+<div class="card metric__EW_SLOT_3__"><span class="metric-icon">__EW_SLOT_0__</span>
+<div class="number">__EW_SLOT_1__</div>
+<h3 __EW_SLOT_4__>__EW_SLOT_2__</h3>
+</div>
+</script>
+<script type="text/html" id="workspace-metric-grid-template">
+<div class="metric-grid__EW_SLOT_1__">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-field-template">
+<div class="field">
+<label for="f-__EW_SLOT_0__">__EW_SLOT_1__</label><input id="f-__EW_SLOT_2__" name="__EW_SLOT_3__" type="__EW_SLOT_4__" value="__EW_SLOT_5__" __EW_SLOT_6__>
+</div>
+</script>
+<script type="text/html" id="workspace-option-template">
+<option value="__EW_SLOT_0__" __EW_SLOT_1__>__EW_SLOT_2__</option>
+</script>
+<script type="text/html" id="workspace-field-template-2">
+<div class="field">
+<label for="f-__EW_SLOT_0__">__EW_SLOT_1__</label><select id="f-__EW_SLOT_2__" name="__EW_SLOT_3__">__EW_SLOT_4__</select>
+</div>
+</script>
+
+<script type="text/html" id="workspace-option-template-2">
+<option value="__EW_SLOT_0__" __EW_SLOT_1__>__EW_SLOT_2__</option>
+</script>
+<script type="text/html" id="workspace-toolbar-template">
+<div class="toolbar__EW_SLOT_3__"><input aria-label="Search" id="search" type="search" placeholder="__EW_SLOT_0__" value="__EW_SLOT_1__"><select aria-label="Filter" id="filter">__EW_SLOT_2__</select><span id="result-count" class="muted"></span>__EW_SLOT_4__
+</div>
+</script>
+<script type="text/html" id="workspace-th-template">
+<th scope="col">__EW_SLOT_0__</th>
+</script>
+<script type="text/html" id="workspace-table-scroll-template">
+<div class="table-scroll record-table-scroll">
+<table class="record-table record-table--__EW_SLOT_2__">
+<thead>
+<tr>__EW_SLOT_0__</tr>
+</thead>
+<tbody>__EW_SLOT_1__</tbody>
+</table>
+</div>
+</script>
+<script type="text/html" id="workspace-text-btn-template">
+<tr><td data-label="Examination"><button class="text-btn" data-action="exam-details" data-id="__EW_SLOT_0__">__EW_SLOT_1__</button><small>__EW_SLOT_2__ · __EW_SLOT_3__</small>__EW_SLOT_8__</td><td data-label="Schedule">__EW_SLOT_4__<small>__EW_SLOT_5__ minutes</small></td><td data-label="Status">__EW_SLOT_6__</td><td data-label="Actions">
+<div class="actions examination-row-actions">__EW_SLOT_7__</div></td>
+</tr>
+</script>
+<script type="text/html" id="workspace-upcoming-empty-template">
+<div class="dashboard-card-empty empty-state">
+<h3>No upcoming examinations.</h3>
+<p>Your scheduled examinations will appear here.</p>
+</div>
+</script>
+
+<script type="text/html" id="workspace-upcoming-table-template">
+<div class="table-scroll upcoming-table">
+<table class="upcoming-exams-table" role="table" aria-label="Upcoming examinations">
+<thead role="rowgroup"><tr role="row">
+<th scope="col" role="columnheader">Examination</th>
+<th scope="col" role="columnheader">Class</th>
+<th scope="col" role="columnheader">Date &amp; time</th>
+<th scope="col" role="columnheader">Status</th>
+<th scope="col" role="columnheader">Actions</th>
+</tr></thead>
+<tbody role="rowgroup">__EW_SLOT_0__</tbody>
+</table>
+</div>
+__EW_SLOT_1__
+</script>
+<script type="text/html" id="workspace-text-btn-template-2">
+<tr role="row"><td role="cell" data-label="Examination"><button class="text-btn" data-action="exam-details" data-id="__EW_SLOT_0__">__EW_SLOT_1__</button></td><td role="cell" data-label="Class">__EW_SLOT_2__<small>__EW_SLOT_3__</small></td><td role="cell" data-label="Date & time">__EW_SLOT_4__<small>__EW_SLOT_5__ minutes</small></td><td role="cell" data-label="Status">__EW_SLOT_6__</td><td role="cell" data-label="Actions">
+<div class="actions">__EW_SLOT_7__</div></td>
+</tr>
+</script>
+<script type="text/html" id="workspace-activity-template">
+<div class="activity"><span class="round-avatar">✓</span><time>__EW_SLOT_0__</time>
+<div>
+<p>__EW_SLOT_1__</p>
+</div>
+</div>
+</script>
+<script type="text/html" id="workspace-activity-template-2">
+<div class="activity"><span class="round-avatar">◷</span><time>__EW_SLOT_0__</time>
+<div><strong>__EW_SLOT_1__</strong>
+<p>__EW_SLOT_2__ · simulated</p>
+<p class="activity-context">__EW_SLOT_3__</p>
+</div>
+</div>
+</script>
+<script type="text/html" id="workspace-dashboard-grid-template">
+<div class="dashboard-grid">
+        <section class="card dashboard-upcoming dashboard-summary-card">
+<div class="card-head section-header row-between dashboard-summary-header">
+<h3 class="section-heading">Upcoming examinations</h3><a class="dashboard-action-link" href="#examinations">View all →</a>
+</div>
+        __EW_SLOT_1__
+        </section>
+        <section class="card dashboard-live dashboard-summary-card">
+<div class="card-head section-header row-between dashboard-summary-header">
+<h3 class="section-heading">Live Exam Snapshot</h3>__EW_SLOT_4__
+</div>__EW_SLOT_2__</section>
+      </div>
+      <section class="card dashboard-examination-results">
+<div class="card-head row-between dashboard-summary-header dashboard-results-header">
+<h3>Recent Examination Results</h3><a class="dashboard-action-link" href="#reports" data-action="all-reports">View all →</a>
+</div>
+        __EW_SLOT_3__
+        
+      </section>
+</script>
+<script type="text/html" id="workspace-recent-results-list-template">
+<ul class="recent-results-list">__EW_SLOT_0__</ul>
+</script>
+<script type="text/html" id="workspace-recent-result-template">
+<li><div class="recent-result-entry">
+<button type="button" class="recent-result-information recent-result-details" data-action="exam-details" data-id="__EW_SLOT_0__">
+<strong>__EW_SLOT_1__</strong><span class="recent-result-class">__EW_SLOT_2__</span>
+</button>
+<button type="button" class="btn small recent-result-report" data-action="open-exam-report" data-id="__EW_SLOT_0__" aria-label="View report for __EW_SLOT_1__">View Report</button>
+</div></li>
+</script>
+<script type="text/html" id="workspace-recent-results-empty-template">
+<div class="recent-results-empty empty-state">
+<span class="recent-results-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v4H9zM9 12h6M9 16h6"/></svg></span>
+<h3>No examination results yet</h3><p>Completed examinations will appear here.</p>
+</div>
+</script>
+<script type="text/html" id="workspace-empty-template-2">
+<div class="snapshot-empty empty-state">
+<h3>No active exam monitoring</h3>
+<p>Ongoing examinations will appear here.</p>
+</div>
+</script>
+<script type="text/html" id="workspace-snapshot-action-template">
+<button type="button" class="dashboard-action-link snapshot-monitor-link" data-action="monitor-exam" data-id="__EW_SLOT_0__">View Monitoring &rarr;</button>
+</script>
+<script type="text/html" id="workspace-snapshot-body-template">
+<div class="snapshot-body">
+<h4 class="snapshot-title">__EW_SLOT_0__</h4>
+<div class="snapshot-class-row"><p class="snapshot-class muted">__EW_SLOT_1__</p>__EW_SLOT_4__</div>
+<p class="snapshot-participants">__EW_SLOT_2__</p>
+</div>
+</script>
+<script type="text/html" id="workspace-results-template">
+<div id="results">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-card-template-2">
+<section class="card class-card">
+<div class="class-card-header"><span class="metric-icon">__EW_SLOT_0__</span><div class="class-card-information"><h2>__EW_SLOT_2__</h2><p>__EW_SLOT_3__</p></div></div>
+<div class="class-card-meta">__EW_SLOT_1____EW_SLOT_4__</div>
+<div class="card-footer">__EW_SLOT_5__ enrolled students &middot; __EW_SLOT_7__ examinations</div>
+<div class="actions">__EW_SLOT_6__</div>
+</section>
+</script>
+<script type="text/html" id="workspace-class-grid-template">
+<div class="class-grid">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-card-template-3">
+<section class="card" id="results">__EW_SLOT_0__</section>
+</script>
+<script type="text/html" id="workspace-option-template-3">
+<option value="__EW_SLOT_0__" __EW_SLOT_1__>__EW_SLOT_2__</option>
+</script>
+<script type="text/html" id="workspace-option-template-4">
+<option value="__EW_SLOT_0__" __EW_SLOT_1__>__EW_SLOT_2__</option>
+</script>
+
+
+
+
+
+<script type="text/html" id="workspace-td-template">
+<td>__EW_SLOT_0__</td>
+</script>
+
+
+<script type="text/html" id="workspace-activity-template-3">
+<div class="activity"><span class="round-avatar">◷</span>
+<div><strong>__EW_SLOT_0__</strong>
+<p>__EW_SLOT_1__ · __EW_SLOT_3__</p><time>__EW_SLOT_2__</time>
+</div>
+</div>
+</script>
+<script type="text/html" id="workspace-option-template-5">
+<option value="__EW_SLOT_0__" __EW_SLOT_1__>__EW_SLOT_2__</option>
+</script>
+
+<script type="text/html" id="workspace-tr-template">
+<tr><td><strong>__EW_SLOT_0__</strong><small>__EW_SLOT_1__</small></td><td>__EW_SLOT_2__</td><td>__EW_SLOT_3__</td><td>__EW_SLOT_4__</td><td>__EW_SLOT_5__</td><td>__EW_SLOT_6__</td>
+</tr>
+</script>
+
+
+
+<script type="text/html" id="workspace-card-template-5">
+<section class="card teacher-profile-card">
+__EW_SLOT_4__
+<header class="teacher-profile-header"><div class="profile-photo-group"><button type="button" id="profile-photo-trigger" class="profile-photo-trigger" data-action="profile-photo" aria-label="Change profile photo" aria-describedby="profile-photo-error" title="Change profile photo"><span id="profile-photo-preview" class="profile-photo-preview">__EW_SLOT_0__</span><span class="profile-photo-overlay" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="4"/></svg></span></button>__EW_SLOT_5__<span class="error" id="profile-photo-error" aria-live="polite"></span></div><div class="teacher-profile-identity"><h2>__EW_SLOT_1__</h2><p>__EW_SLOT_2__</p><p class="muted">__EW_SLOT_3__</p></div>__EW_SLOT_6__</header>
+__EW_SLOT_7__
+__EW_SLOT_8__
+</section>
+</script>
+
+
+
+<script type="text/html" id="workspace-dialog-head-template">
+<div class="dialog-head">
+<h2 id="dialog-title">__EW_SLOT_0__</h2><button type="button" class="close-dialog" aria-label="Close dialog">×</button>
+</div>
+<div class="dialog-body">__EW_SLOT_1__</div>
+</script>
+<script type="text/html" id="workspace-actions-template-2">
+<p>__EW_SLOT_0__</p>
+<form class="confirmation-form">
+<div class="actions">__EW_SLOT_1__<button class="btn danger">__EW_SLOT_2__</button></div>
+<p id="workspace-confirm-error" class="notice" role="alert" hidden></p>
+</form>
+</script>
+<script type="text/html" id="workspace-btn-template-2">
+<form>__EW_SLOT_0____EW_SLOT_1__<button class="btn">Save class</button>
+</form>
+</script>
+
+<script type="text/html" id="workspace-tr-template-2">
+<tr><td data-label="Student Name">__EW_SLOT_0__</td><td data-label="Student Number">__EW_SLOT_1__</td><td data-label="School Email">__EW_SLOT_2__</td><td data-label="Actions">__EW_SLOT_3__</td>
+</tr>
+</script>
+<script type="text/html" id="workspace-btn-template-3">
+<form>__EW_SLOT_0____EW_SLOT_1____EW_SLOT_2__<button class="btn">Add to class</button>
+</form>
+</script>
+<script type="text/html" id="workspace-hint-template">
+<form>__EW_SLOT_0____EW_SLOT_1____EW_SLOT_2__<p class="hint">Use an examination-specific docs.google.com/forms or forms.gle link.</p>
+<div class="twocol">__EW_SLOT_3____EW_SLOT_4__</div>__EW_SLOT_5__<div class="field">
+<label for="f-code">Examination code</label>
+<div class="code-input"><input id="f-code" name="code" readonly required maxlength="24" pattern="[A-Za-z0-9-]{4,24}" value="__EW_SLOT_6__">__EW_SLOT_7__</div>
+</div>
+<div class="field">
+<label for="f-instructions">Examination instructions</label><textarea id="f-instructions" name="instructions" required maxlength="2000">__EW_SLOT_8__</textarea>
+</div>
+<h3 class="section-heading">Simulated monitoring settings</h3>__EW_SLOT_9____EW_SLOT_11____EW_SLOT_12____EW_SLOT_13__<p class="muted">No automatic warnings or penalties. These settings only control mock event generation.</p><button class="btn">Save examination</button>
+<p id="exam-save-error" class="notice" role="alert" aria-live="assertive" hidden></p>
+</form>
+</script>
+
+<script type="text/html" id="workspace-td-template-2">
+<td>__EW_SLOT_0__</td>
+</script>
+<script type="text/html" id="workspace-tr-template-3">
+<tr><td>__EW_SLOT_0__</td><td>__EW_SLOT_1__<div>__EW_SLOT_2__</div></td>__EW_SLOT_3__</tr>
+</script>
+<script type="text/html" id="workspace-report-submission-empty-template">
+<div class="empty empty-state"><h3>Submission data unavailable</h3><p>Google Forms/Sheets submission data has not been integrated for this examination. No verified totals or scores are available.</p></div>
+</script>
+<script type="text/html" id="workspace-report-monitoring-empty-template">
+<div class="empty empty-state"><h3>No monitoring records available</h3><p>Recorded monitoring activity will appear here when available.</p></div>
+</script>
+<script type="text/html" id="workspace-report-list-empty-template">
+<div class="empty empty-state"><h3>No examination reports yet</h3><p>Completed examinations will appear here.</p></div>
+</script>
+<script type="text/html" id="workspace-h-template">
+<h3>__EW_SLOT_0__</h3>__EW_SLOT_1__
+</script>
+
+<script type="text/html" id="workspace-tr-template-4">
+<tr><td data-label="Student Name">__EW_SLOT_0__</td><td data-label="Student Number">__EW_SLOT_1__</td><td data-label="School Email">__EW_SLOT_2__</td>
+</tr>
+</script>
+<script type="text/html" id="workspace-p-template">
+<p>Clipboard access is restricted in this browser. Select the code and press Ctrl+C.</p>__EW_SLOT_0__
+</script>
+<script type="text/html" id="workspace-detail-grid-template-2">
+<h2>__EW_SLOT_0__</h2>
+<p>__EW_SLOT_1__ · __EW_SLOT_2__</p>
+<div class="detail-grid">
+<div><small>Examination</small><strong>__EW_SLOT_3__ __EW_SLOT_4__</strong>
+</div>
+<div><small>Last recorded connection</small>__EW_SLOT_5__</div>
+<div><small>Started</small><strong>__EW_SLOT_6__</strong>
+</div>
+<div><small>Submission status</small><strong>__EW_SLOT_7__</strong>
+</div>
+</div><p class="muted">__EW_SLOT_10__</p>__EW_SLOT_8__<p class="muted">Activity is silently recorded. No automatic warnings, penalties, or conclusions about academic misconduct are applied.</p>
+<h3 class="section-heading">Student activity timeline</h3>__EW_SLOT_9__
+</script>
+<script type="text/html" id="workspace-activity-template-4">
+<div class="activity"><span class="round-avatar">__EW_SLOT_0__</span>
+<div><strong>__EW_SLOT_1__ __EW_SLOT_2__</strong>
+<p>__EW_SLOT_3__</p><time>__EW_SLOT_4__</time>
+</div>
+</div>
+</script>
+<script type="text/html" id="workspace-muted-template">
+__EW_SLOT_0____EW_SLOT_1__
+</script>
+
+
+
+
+
+
+
+
+  
+<script src="status.js" defer></script>
+<script src="api-config.js"></script><script src="api-client.js"></script><script src="vendor/socket.io.min.js"></script><script src="realtime-client.js"></script><script src="live-adapter.js"></script><script src="backend-adapter.js"></script>
+<script src="workspace-helpers.js" defer></script>
+  
+  <script src="workspace.js" defer></script>
+  <script src="script.js" defer></script>
+
+
+
+<script type="text/html" id="workspace-notifications-template">
+<div class="notification-toolbar" aria-label="Notification controls">
+<div class="actions" role="group" aria-label="Filter notifications">
+<button type="button" class="btn outline small" data-action="notification-filter" data-id="all" aria-pressed="__EW_SLOT_0__">All</button>
+<button type="button" class="btn outline small" data-action="notification-filter" data-id="unread" aria-pressed="__EW_SLOT_1__">Unread</button>
+</div>
+<div class="actions notification-toolbar-actions">
+<button type="button" class="btn secondary small" data-action="notifications-read" __EW_SLOT_2__>Mark all as read</button>
+<button type="button" class="btn small danger" data-action="notifications-clear" __EW_SLOT_5__>Clear Notifications</button>
+</div>
+</div>
+<div class="card notification-inbox" aria-live="polite">__EW_SLOT_3____EW_SLOT_4__</div>
+</script>
+<script type="text/html" id="workspace-clear-notifications-template">
+<form class="confirmation-form"><p>Are you sure you want to clear all notifications? This action cannot be undone.</p>
+<p class="notice" role="alert" hidden>Notifications could not be cleared. Please try again when browser storage is available.</p>
+<div class="actions"><button type="button" class="btn secondary" data-action="close-dialog">Cancel</button><button type="submit" class="btn danger">Clear Notifications</button></div></form>
+</script>
+<script type="text/html" id="workspace-notification-group-template">
+<section class="notification-group" aria-label="__EW_SLOT_0__ notifications"><h2 class="section-heading section-header">__EW_SLOT_0__</h2><ul>__EW_SLOT_1__</ul></section>
+</script>
+<script type="text/html" id="workspace-notification-row-template">
+<li><button type="button" class="notification-row__EW_SLOT_0__" data-action="notification-open" data-id="__EW_SLOT_2__"><span class="notification-category-icon" aria-hidden="true">__EW_SLOT_1__</span><span class="notification-information"><span class="notification-message">__EW_SLOT_3__</span><span class="notification-description">__EW_SLOT_8__</span><span class="notification-meta"><span>__EW_SLOT_4__</span><time datetime="__EW_SLOT_5__">__EW_SLOT_6__</time></span></span>__EW_SLOT_7__</button></li>
+</script>
+
+<script type="text/html" id="workspace-notifications-empty-template">
+<div class="empty empty-state"><h3>__EW_SLOT_0__</h3><p>__EW_SLOT_1__</p></div>
+</script>
+
+<script type="text/html" id="workspace-class-status-confirm-template">
+<form class="confirmation-form"><p>__EW_SLOT_0__</p><p class="notice" role="alert" hidden></p><div class="actions"><button type="button" class="btn secondary" data-action="close-dialog">Cancel</button><button type="submit" class="btn">__EW_SLOT_1__</button></div></form>
+</script>
+
+<script type="text/html" id="workspace-class-examination-row-template">
+<tr><td data-label="Examination">__EW_SLOT_0__</td><td data-label="Schedule">__EW_SLOT_1__</td><td data-label="Status">__EW_SLOT_2__</td><td data-label="Actions"><div class="actions">__EW_SLOT_3__</div></td></tr>
+</script>
+<script type="text/html" id="workspace-class-term-template">
+<p class="muted">__EW_SLOT_0__</p>
+</script>
+<script type="text/html" id="workspace-class-management-template">
+<div class="actions space-top" role="group" aria-label="Class management">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-class-details-page-template">
+<a class="dashboard-action-link class-back-link" href="#classes">&larr; Back to Classes</a>
+<div class="actions class-detail-tabs" role="tablist" aria-label="Class details">
+<button type="button" class="btn outline small" id="class-overview-tab" role="tab" aria-controls="class-overview-panel" aria-selected="__EW_SLOT_5__" tabindex="__EW_SLOT_14__" data-action="class-tab" data-id="overview">Overview</button>
+<button type="button" class="btn outline small" id="class-students-tab" role="tab" aria-controls="class-students-panel" aria-selected="__EW_SLOT_6__" tabindex="__EW_SLOT_15__" data-action="class-tab" data-id="students">Students</button>
+<button type="button" class="btn outline small" id="class-examinations-tab" role="tab" aria-controls="class-examinations-panel" aria-selected="__EW_SLOT_7__" tabindex="__EW_SLOT_16__" data-action="class-tab" data-id="examinations">Examinations</button>
+</div>
+<section class="card class-detail-panel" id="class-overview-panel" role="tabpanel" aria-labelledby="class-overview-tab" __EW_SLOT_8__>__EW_SLOT_9__</section>
+<section class="card class-detail-panel" id="class-students-panel" role="tabpanel" aria-labelledby="class-students-tab" __EW_SLOT_10__>__EW_SLOT_11__</section>
+<section class="card class-detail-panel" id="class-examinations-panel" role="tabpanel" aria-labelledby="class-examinations-tab" __EW_SLOT_12__>__EW_SLOT_13__</section>
+</script>
+<script type="text/html" id="workspace-class-overview-template">
+<h3 class="section-heading">Class overview</h3><dl class="class-overview-grid"><div><dt>Class name</dt><dd>__EW_SLOT_0__</dd></div><div><dt>Section</dt><dd>__EW_SLOT_1__</dd></div>__EW_SLOT_2__<div><dt>Enrolled students</dt><dd>__EW_SLOT_4__</dd></div><div><dt>Examinations</dt><dd>__EW_SLOT_5__</dd></div>__EW_SLOT_6__</dl>__EW_SLOT_7__
+</script>
+<script type="text/html" id="workspace-class-overview-term-template">
+<div><dt>Academic term</dt><dd>__EW_SLOT_0__</dd></div>
+</script>
+<script type="text/html" id="workspace-class-students-template">
+<h3 class="section-heading">Students</h3><div class="toolbar class-detail-toolbar"><input id="class-student-search" type="search" aria-label="Search students" placeholder="Search students" value="__EW_SLOT_0__"><span class="muted">__EW_SLOT_1__ enrolled students</span>__EW_SLOT_2__</div><div id="roster" data-class-id="__EW_SLOT_3__">__EW_SLOT_4__</div>
+</script>
+<script type="text/html" id="workspace-class-students-empty-template">
+<div class="empty empty-state"><h3>__EW_SLOT_0__</h3><p>__EW_SLOT_1__</p></div>
+</script>
+<script type="text/html" id="workspace-class-examinations-empty-template">
+<div class="empty empty-state"><h3>No examinations for this class</h3><p>Examinations associated with this class will appear here.</p></div>
+</script>
+<script type="text/html" id="workspace-class-missing-template">
+<a class="dashboard-action-link" href="#classes">&larr; Back to Classes</a><div class="empty empty-state"><h3>This class is unavailable</h3><p>It may have been removed or the class link is invalid.</p></div>
+</script>
+<script type="text/html" id="workspace-class-archived-status-template">
+<div><dt>Status</dt><dd>__EW_SLOT_0__</dd></div>
+</script>
+<script type="text/html" id="workspace-exam-details-page-template">
+<a class="dashboard-action-link class-back-link" href="#examinations">&larr; Back to Examinations</a>
+<div class="actions class-detail-tabs" role="tablist" aria-label="Examination details">
+<button type="button" class="btn outline small" id="exam-overview-tab" role="tab" aria-controls="exam-overview-panel" aria-selected="__EW_SLOT_3__" tabindex="__EW_SLOT_9__" data-action="exam-tab" data-id="overview">Overview</button>
+<button type="button" class="btn outline small" id="exam-monitoring-tab" role="tab" aria-controls="exam-monitoring-panel" aria-selected="__EW_SLOT_4__" tabindex="__EW_SLOT_10__" data-action="exam-tab" data-id="monitoring">Monitoring &amp; Reports</button>
+</div>
+<section class="card class-detail-panel" id="exam-overview-panel" role="tabpanel" aria-labelledby="exam-overview-tab" __EW_SLOT_5__>__EW_SLOT_6__</section>
+<section class="card class-detail-panel" id="exam-monitoring-panel" role="tabpanel" aria-labelledby="exam-monitoring-tab" __EW_SLOT_7__>__EW_SLOT_8__</section>
+</script>
+<script type="text/html" id="workspace-exam-overview-template">
+<div class="examination-overview-header"><h3 class="section-heading">Examination overview</h3><div class="actions" role="group" aria-label="Examination management">__EW_SLOT_9__</div></div><dl class="class-overview-grid"><div><dt>Examination Title</dt><dd>__EW_SLOT_0__</dd></div><div><dt>Class</dt><dd>__EW_SLOT_1__</dd></div><div><dt>Section</dt><dd>__EW_SLOT_2__</dd></div><div><dt>Status</dt><dd>__EW_SLOT_3__</dd></div><div><dt>Schedule</dt><dd>__EW_SLOT_4__</dd></div><div><dt>Duration</dt><dd>__EW_SLOT_5__ minutes</dd></div><div><dt>Examination Code</dt><dd class="examination-code"><code id="exam-code-value">__EW_SLOT_6__</code>__EW_SLOT_7__</dd></div><div class="examination-form-field"><dt>Google Form</dt><dd>__EW_SLOT_8__</dd></div></dl>
+</script>
+<script type="text/html" id="workspace-exam-management-template">
+<div class="actions space-top" role="group" aria-label="Examination management">__EW_SLOT_0__</div>
+</script>
+
+<script type="text/html" id="workspace-exam-form-template">
+<span class="examination-code"><a class="examination-form-address" data-exam-form href="__EW_SLOT_0__" target="_blank" rel="noopener noreferrer">__EW_SLOT_0__</a></span>
+</script>
+<script type="text/html" id="workspace-exam-form-unavailable-template">
+<span class="muted">No Google Form linked to this examination.</span>
+</script>
+
+
+<script type="text/html" id="workspace-exam-monitoring-template">
+<div class="examination-monitoring-summary-grid">
+<section class="card examination-summary-card" aria-label="Examination status"><h3 class="section-heading">Examination Status</h3><dl><div><dt>Current status</dt><dd>__EW_SLOT_0__</dd></div><div><dt>Schedule</dt><dd>__EW_SLOT_1__</dd></div><div><dt>Duration</dt><dd>__EW_SLOT_2__ minutes</dd></div><div><dt>Total assigned students</dt><dd>__EW_SLOT_3__</dd></div></dl></section>
+<section class="card examination-summary-card" aria-label="Submission summary"><h3 class="section-heading">Submission Summary</h3><dl><div><dt>Students submitted</dt><dd data-summary="submitted">__EW_SLOT_4__</dd></div><div><dt>Students not submitted</dt><dd data-summary="not-submitted">__EW_SLOT_5__</dd></div><div><dt>Data availability</dt><dd data-summary="availability">__EW_SLOT_6__</dd></div></dl><p class="muted">__EW_SLOT_7__</p><p class="muted">__EW_SLOT_8__</p></section>
+<section class="card examination-summary-card" aria-label="Monitoring summary"><h3 class="section-heading">Monitoring Summary</h3><dl><div><dt>Tab switches</dt><dd data-summary="tab">__EW_SLOT_9__</dd></div><div><dt>Focus-loss events</dt><dd data-summary="focus">__EW_SLOT_10__</dd></div><div><dt>Window Changes</dt><dd data-summary="window">__EW_SLOT_11__</dd></div><div><dt>Monitoring interruptions</dt><dd data-summary="interruptions">__EW_SLOT_12__</dd></div></dl><p class="muted">__EW_SLOT_13__</p></section>
+</div>__EW_SLOT_14__
+</script>
+<script type="text/html" id="workspace-exam-summary-actions-template">
+<section class="examination-summary-actions" aria-label="Monitoring and report actions"><div class="actions">__EW_SLOT_0__</div><p class="muted" role="status">__EW_SLOT_1__</p></section>
+</script>
+<script type="text/html" id="workspace-exam-history-page-template">
+<a class="dashboard-action-link class-back-link" href="#__EW_SLOT_0__">&larr; Back to Examination Details</a><section class="card class-detail-panel examination-history-content"><h3>__EW_SLOT_1__</h3>__EW_SLOT_2__<h3 class="section-heading">Recorded events</h3>__EW_SLOT_3__</section>
+</script>
+<script type="text/html" id="workspace-exam-session-record-template">
+<div class="examination-session-record"><h3>Session __EW_SLOT_0__</h3><dl class="class-overview-grid"><div><dt>Status</dt><dd>__EW_SLOT_1__</dd></div><div><dt>Started</dt><dd>__EW_SLOT_2__</dd></div><div><dt>Ended</dt><dd>__EW_SLOT_3__</dd></div></dl></div>
+</script>
+<script type="text/html" id="workspace-exam-missing-template">
+<a class="dashboard-action-link" href="#examinations">&larr; Back to Examinations</a><div class="empty empty-state"><h3>This examination is unavailable</h3><p>It may have been removed or the examination link is invalid.</p></div>
+</script>
+<script type="text/html" id="workspace-create-examination-template">
+<form id="create-examination-form" novalidate>
+<div class="field"><label for="create-exam-title">Examination Title *</label><input id="create-exam-title" name="title" type="text" required maxlength="140" value="__EW_SLOT_0__" aria-invalid="false" aria-describedby="create-exam-title-error"><span class="error" id="create-exam-title-error" aria-live="polite"></span></div>
+<div class="field"><label for="create-exam-classId">Class *</label><select id="create-exam-classId" name="classId" required aria-invalid="false" aria-describedby="create-exam-classId-error">__EW_SLOT_1__</select><span class="error" id="create-exam-classId-error" aria-live="polite"></span></div>
+<div class="field"><label for="create-exam-url">Google Form URL *</label><input id="create-exam-url" name="url" type="url" required value="__EW_SLOT_2__" placeholder="https://docs.google.com/forms/d/e/.../viewform" aria-invalid="false" aria-describedby="create-exam-url-error"><span class="error" id="create-exam-url-error" aria-live="polite"></span></div>
+<div class="twocol"><div class="field"><label for="create-exam-schedule">Schedule *</label><input id="create-exam-schedule" name="schedule" type="datetime-local" required value="__EW_SLOT_3__" aria-invalid="false" aria-describedby="create-exam-schedule-error"><span class="error" id="create-exam-schedule-error" aria-live="polite"></span></div><div class="field"><label for="create-exam-duration">Duration (minutes) *</label><input id="create-exam-duration" name="duration" type="number" required min="1" max="480" step="1" value="__EW_SLOT_4__" aria-invalid="false" aria-describedby="create-exam-duration-error"><span class="error" id="create-exam-duration-error" aria-live="polite"></span></div></div>
+<p id="create-exam-save-error" class="notice" role="alert" hidden></p>
+<div class="actions exam-create-actions"><button type="button" class="btn secondary" data-action="close-dialog">Cancel</button><button type="submit" class="btn">__EW_SLOT_5__</button></div>
+</form>
+</script>
+<script type="text/html" id="workspace-detailed-report-template">
+<div class="report-page-toolbar"><a href="#__EW_SLOT_0__" class="text-link">← Back to Reports</a>__EW_SLOT_1__</div>
+<section class="card report-examination-info"><h3>__EW_SLOT_2__</h3><dl class="report-info-grid"><div><dt>Class</dt><dd>__EW_SLOT_3__</dd></div><div><dt>Section</dt><dd>__EW_SLOT_4__</dd></div><div><dt>Status</dt><dd>__EW_SLOT_5__</dd></div><div><dt>Schedule</dt><dd>__EW_SLOT_6__</dd></div><div><dt>Duration</dt><dd>__EW_SLOT_7__ minutes</dd></div><div><dt>Assigned students</dt><dd>__EW_SLOT_8__</dd></div></dl></section>
+<div class="statistics-grid report-summary-grid">__EW_SLOT_9__</div>
+<p class="muted report-data-note">__EW_SLOT_10__</p>
+<section class="card report-student-card"><div class="card-head section-header"><h3 class="section-heading">Student Activity Summary</h3></div><div class="table-wrap">__EW_SLOT_11__</div></section>
+<section class="card report-activity-card">__EW_SLOT_12__</section>
+</script>
+<script type="text/html" id="workspace-report-summary-card-template">
+<section class="card metric statistics-card report-summary-card"><span class="metric-icon" aria-hidden="true">__EW_SLOT_2__</span><span class="number report-summary-value" title="__EW_SLOT_0__">__EW_SLOT_0__</span><h3 title="__EW_SLOT_1__">__EW_SLOT_1__</h3>__EW_SLOT_3__</section>
+</script>
+<script type="text/html" id="workspace-report-student-row-template">
+<tr><td data-label="Student Name"><strong>__EW_SLOT_0__</strong><small class="muted">__EW_SLOT_1__</small><small class="student-participation">__EW_SLOT_8__</small></td><td data-label="Submission Status">__EW_SLOT_2__</td><td data-label="Tab Switches">__EW_SLOT_3__</td><td data-label="Focus Loss">__EW_SLOT_4__</td><td data-label="Window Changes">__EW_SLOT_5__</td><td data-label="Monitoring Interruptions">__EW_SLOT_6__</td><td data-label="Actions">__EW_SLOT_7__</td></tr>
+</script>
+<script type="text/html" id="workspace-report-event-row-template">
+<tr><td data-label="Timestamp">__EW_SLOT_0__</td><td data-label="Event Type">__EW_SLOT_1__</td><td data-label="Description">__EW_SLOT_2__<small class="muted">__EW_SLOT_3__</small></td><td data-label="Student">__EW_SLOT_4__<small class="muted">__EW_SLOT_5__</small></td></tr>
+</script>
+<script type="text/html" id="workspace-report-history-template">
+<div class="card-head section-header report-history-heading"><div><h3 class="section-heading" id="report-activity-heading" tabindex="-1">Detailed Activity History</h3><p class="muted">__EW_SLOT_0__</p></div><label>Event type<select id="report-event-type">__EW_SLOT_1__</select></label></div><div class="table-wrap" aria-live="polite">__EW_SLOT_2__</div>__EW_SLOT_3__
+</script>
+
+<script type="text/html" id="workspace-report-select-student-template">
+<div class="card-head section-header report-history-heading"><h3 class="section-heading">Detailed Activity History</h3></div><div class="report-history-placeholder empty-state"><h3>No student selected</h3><p>Select View Activity beside a student to see their recorded events.</p></div>
+</script>
+<script type="text/html" id="workspace-record-list-template">
+<div class="record-list" data-record-list="__EW_SLOT_0__">__EW_SLOT_1__</div>
+</script>
+<script type="text/html" id="workspace-record-pagination-template">
+<nav class="notification-pagination record-pagination__EW_SLOT_6__" aria-label="__EW_SLOT_5__ pages"><button type="button" class="dashboard-action-link" data-action="records-previous" data-id="__EW_SLOT_0__" __EW_SLOT_1__>Previous</button><span role="status" aria-live="polite">Page __EW_SLOT_2__ of __EW_SLOT_3__</span><button type="button" class="dashboard-action-link" data-action="records-next" data-id="__EW_SLOT_0__" __EW_SLOT_4__>Next</button></nav>
+</script>
+<script type="text/html" id="workspace-live-monitoring-template">
+__EW_SLOT_0__<div class="live-examination-heading"><div><h3>__EW_SLOT_1__</h3><p class="muted">__EW_SLOT_2__ &middot; __EW_SLOT_3__</p></div><div class="actions">__EW_SLOT_4____EW_SLOT_5__</div></div>
+
+<p class="live-connection-status __EW_SLOT_8__" role="status" aria-live="polite">__EW_SLOT_7__</p><div id="monitor-content">__EW_SLOT_6__</div>
+</script>
+<script type="text/html" id="workspace-live-empty-template">
+<div class="live-monitoring-empty empty-state"><h3>No examinations currently in progress.</h3><p>Active examinations will appear here once monitoring begins.</p><a class="btn small" href="#examinations">Go to Examinations</a></div>
+</script>
+<script type="text/html" id="workspace-live-examination-choices-template">
+<div class="live-examination-choices" role="group" aria-label="Select an ongoing examination">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-live-examination-choice-template">
+<button type="button" class="card live-examination-choice" data-action="select-live-examination" data-id="__EW_SLOT_0__" aria-pressed="__EW_SLOT_1__"><strong>__EW_SLOT_2__</strong><span>__EW_SLOT_3__ &middot; __EW_SLOT_4__</span></button>
+</script>
+<script type="text/html" id="workspace-live-summary-grid-template">
+<div class="statistics-grid live-summary-grid">__EW_SLOT_0__</div>
+</script>
+<script type="text/html" id="workspace-live-summary-card-template">
+<section class="card metric statistics-card live-summary-card"><span class="metric-icon" aria-hidden="true">__EW_SLOT_2__</span><span class="number live-summary-number" title="__EW_SLOT_0__">__EW_SLOT_0__</span><h3 title="__EW_SLOT_1__">__EW_SLOT_1__</h3>__EW_SLOT_3__</section>
+</script>
+<script type="text/html" id="workspace-reports-overview-card-template">
+<section class="card metric statistics-card reports-summary-card"><span class="metric-icon" aria-hidden="true">__EW_SLOT_2__</span><span class="number live-summary-number" title="__EW_SLOT_0__">__EW_SLOT_0__</span><h3 title="__EW_SLOT_1__">__EW_SLOT_1__</h3>__EW_SLOT_3__</section>
+</script>
+<script type="text/html" id="workspace-statistics-note-template"><small class="statistics-note" tabindex="0" title="__EW_SLOT_0__"><span>__EW_SLOT_0__</span></small></script>
+<script type="text/html" id="workspace-live-content-template">
+__EW_SLOT_0__
+<div class="toolbar live-student-toolbar"><input type="search" id="monitor-search" aria-label="Search monitoring students" placeholder="Search student name, number, or email..." value="__EW_SLOT_2__"><select id="monitor-filter" aria-label="Filter connection status">__EW_SLOT_3__</select></div>
+<section class="card live-students-card"><div class="card-head section-header"><h3>Student Monitoring</h3></div>__EW_SLOT_1__</section>
+
+</script>
+<script type="text/html" id="workspace-live-student-row-template">
+<tr><td data-label="Student Name"><strong>__EW_SLOT_0__</strong><small>__EW_SLOT_1__</small><small class="student-participation">__EW_SLOT_6__</small></td><td data-label="Connection Status">__EW_SLOT_2__</td><td data-label="Activity Status">__EW_SLOT_3__</td><td data-label="Last Activity">__EW_SLOT_4__</td><td data-label="Total Events">__EW_SLOT_5__<small>__EW_SLOT_7__</small></td><td data-label="Submission">__EW_SLOT_8__<small>__EW_SLOT_9__</small></td></tr>
+</script>
+
+<script type="text/html" id="workspace-end-monitoring-template">
+<form class="confirmation-form"><p>Are you sure you want to end monitoring for this examination? Student monitoring stops at the next server status check. Recorded activity remains available in Reports.</p><p id="end-monitoring-error" class="notice" role="alert" hidden></p><div class="actions exam-create-actions"><button type="button" class="btn secondary" data-action="close-dialog">Cancel</button><button type="submit" class="btn danger">End Monitoring</button></div></form>
+</script>
+<script type="text/html" id="workspace-start-monitoring-template">
+<form class="confirmation-form"><p>Are you sure you want to start monitoring for this examination? Students can join after they give consent.</p><p class="notice" role="alert" hidden></p><div class="actions exam-create-actions"><button type="button" class="btn secondary" data-action="close-dialog">Cancel</button><button type="submit" class="btn">Start Monitoring</button></div></form>
+</script>
+<script type="text/html" id="workspace-reports-overview-template">
+<div id="report-summary">__EW_SLOT_0__</div>
+<div class="toolbar reports-analytics-filters"><input id="search" type="search" aria-label="Search completed examination reports" placeholder="Search examination, student, class, or code..." value="__EW_SLOT_1__"><span id="result-count" hidden></span></div>
+<section class="card reports-examination-card"><div class="card-head section-header"><h3>Examination Reports</h3></div><div id="results">__EW_SLOT_2__</div></section>
+</script>
+<script type="text/html" id="workspace-reports-analytics-template">
+__EW_SLOT_0__<p class="muted reports-source-note">__EW_SLOT_1__</p>
+</script>
+
+<script type="text/html" id="workspace-reports-examination-row-template">
+<tr><td data-label="Examination"><strong>__EW_SLOT_0__</strong></td><td data-label="Class / Section">__EW_SLOT_1__<small>__EW_SLOT_2__</small></td><td data-label="Assigned Students">__EW_SLOT_3__</td><td data-label="Monitoring Events">__EW_SLOT_4__<small>__EW_SLOT_5__</small></td><td data-label="Report">__EW_SLOT_6__</td></tr>
+</script>
+<script type="text/html" id="workspace-report-missing-template">
+<a class="dashboard-action-link" href="#reports">&larr; Back to Reports</a><div class="empty empty-state"><h3>This report is unavailable</h3><p>The examination may have been removed or the report link is invalid.</p></div>
+</script>
+</body>
+</html>
